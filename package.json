@@ -1,0 +1,9 @@
+{
+  "name": "nexus-hybrid-llm",
+  "version": "1.0.0",
+  "description": "Intelligent LLM router with smart task-based selection",
+  "main": "index.py",
+  "keywords": ["llm", "openai", "claude", "gemini", "ai", "nexus"],
+  "author": "Mattlk13",
+  "license": "MIT"
+}
